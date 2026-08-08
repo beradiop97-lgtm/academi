@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Academia Pro | Professional Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-tertiary-fixed": "#301400",
+                            "inverse-primary": "#adc7f7",
+                            "on-error": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "surface-container-low": "#f1f4f6",
+                            "primary-fixed": "#d6e3ff",
+                            "error-container": "#ffdad6",
+                            "on-primary": "#ffffff",
+                            "on-tertiary-container": "#e88532",
+                            "surface-variant": "#e0e3e5",
+                            "tertiary": "#371800",
+                            "tertiary-fixed": "#ffdcc5",
+                            "tertiary-fixed-dim": "#ffb783",
+                            "surface-container-lowest": "#ffffff",
+                            "surface-tint": "#455f88",
+                            "background": "#f7fafc",
+                            "on-secondary-fixed-variant": "#00504d",
+                            "secondary-fixed-dim": "#66d8d2",
+                            "surface-bright": "#f7fafc",
+                            "surface-container-highest": "#e0e3e5",
+                            "on-tertiary-fixed-variant": "#703700",
+                            "on-tertiary": "#ffffff",
+                            "on-secondary": "#ffffff",
+                            "outline": "#74777f",
+                            "on-surface-variant": "#43474e",
+                            "primary": "#002045",
+                            "primary-fixed-dim": "#adc7f7",
+                            "surface-dim": "#d7dadc",
+                            "error": "#ba1a1a",
+                            "secondary": "#006a66",
+                            "surface-container-high": "#e5e9eb",
+                            "inverse-surface": "#2d3133",
+                            "on-secondary-container": "#006f6a",
+                            "on-primary-container": "#86a0cd",
+                            "on-primary-fixed-variant": "#2d476f",
+                            "surface-container": "#ebeef0",
+                            "inverse-on-surface": "#eef1f3",
+                            "on-background": "#181c1e",
+                            "on-primary-fixed": "#001b3c",
+                            "on-secondary-fixed": "#00201e",
+                            "on-surface": "#181c1e",
+                            "tertiary-container": "#572900",
+                            "secondary-container": "#81f2eb",
+                            "outline-variant": "#c4c6cf",
+                            "secondary-fixed": "#84f5ee",
+                            "primary-container": "#1a365d",
+                            "surface": "#f7fafc"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {
+                            "lg": "40px",
+                            "gutter": "16px",
+                            "margin-mobile": "16px",
+                            "xs": "8px",
+                            "margin-desktop": "32px",
+                            "base": "4px",
+                            "md": "24px",
+                            "xl": "64px",
+                            "sm": "16px"
+                    },
+                    "fontFamily": {
+                            "caption": [
+                                    "Inter"
+                            ],
+                            "body-md": [
+                                    "Inter"
+                            ],
+                            "label-bold": [
+                                    "Inter"
+                            ],
+                            "headline-lg": [
+                                    "Montserrat"
+                            ],
+                            "body-sm": [
+                                    "Inter"
+                            ],
+                            "headline-md": [
+                                    "Montserrat"
+                            ],
+                            "headline-lg-mobile": [
+                                    "Montserrat"
+                            ],
+                            "body-lg": [
+                                    "Inter"
+                            ],
+                            "headline-xl": [
+                                    "Montserrat"
+                            ],
+                            "headline-xl-mobile": [
+                                    "Montserrat"
+                            ]
+                    },
+                    "fontSize": {
+                            "caption": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "body-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "label-bold": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-lg": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-sm": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-lg-mobile": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "headline-xl": [
+                                    "48px",
+                                    {
+                                            "lineHeight": "56px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "headline-xl-mobile": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "700"
+                                    }
+                            ]
+                    }
+            },
+                },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Ambient Shadows */
+        .shadow-level-1 { box-shadow: 0 2px 4px rgba(26, 54, 93, 0.04); }
+        .shadow-level-2 { box-shadow: 0 10px 20px rgba(26, 54, 93, 0.08); }
+        .shadow-level-3 { box-shadow: 0 20px 40px rgba(26, 54, 93, 0.12); }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased pt-[72px]">
+<!-- TopAppBar (Shared Component) -->
+<header class="bg-surface dark:bg-on-background fixed top-0 w-full z-50 bg-surface-container dark:bg-surface-container-highest shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-base max-w-7xl mx-auto h-[72px]">
+<div class="flex items-center gap-sm">
+<!-- Mobile Menu Icon -->
+<button class="md:hidden text-primary dark:text-primary-fixed p-xs rounded-full hover:bg-surface-variant transition-colors cursor-pointer active:opacity-80" onclick="document.getElementById('mobile-drawer').classList.toggle('-translate-x-full')">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed cursor-pointer active:opacity-80" href="#">
+                    Academia Pro
+                </a>
+</div>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-md">
+<a class="text-secondary dark:text-secondary-fixed font-bold border-b-2 border-secondary font-label-bold text-label-bold py-xs cursor-pointer active:opacity-80" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold py-xs cursor-pointer active:opacity-80" href="#">Courses</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold py-xs cursor-pointer active:opacity-80" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold py-xs cursor-pointer active:opacity-80" href="#">Contact</a>
+</nav>
+<button class="bg-secondary text-on-secondary px-md py-xs rounded-lg font-label-bold text-label-bold shadow-level-1 hover:bg-on-secondary-container transition-colors cursor-pointer active:opacity-80 hidden md:block">
+                Apply Now
+            </button>
+</div>
+</header>
+<!-- NavigationDrawer (Mobile Only) -->
+<div class="fixed inset-y-0 left-0 z-[60] flex flex-col bg-surface dark:bg-on-background h-full w-72 rounded-r-full bg-surface-container-low dark:bg-surface-container-highest shadow-lg transform -translate-x-full transition-transform duration-300 md:hidden" id="mobile-drawer">
+<div class="p-margin-mobile flex justify-between items-center border-b border-surface-variant">
+<span class="font-headline-md text-headline-md text-primary">Menu</span>
+<button class="text-on-surface-variant p-xs rounded-full hover:bg-surface-variant transition-all active:scale-95 duration-150" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<nav class="flex-1 overflow-y-auto py-sm">
+<a class="bg-secondary-container text-on-secondary-container rounded-full mx-xs px-sm py-xs flex items-center gap-sm font-label-bold text-label-bold mb-base hover:bg-surface-variant transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span> Home
+            </a>
+<a class="text-on-surface-variant flex items-center gap-sm mx-xs px-sm py-xs font-label-bold text-label-bold mb-base hover:bg-surface-variant transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span> Courses
+            </a>
+<a class="text-on-surface-variant flex items-center gap-sm mx-xs px-sm py-xs font-label-bold text-label-bold mb-base hover:bg-surface-variant transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="info">info</span> About Us
+            </a>
+<a class="text-on-surface-variant flex items-center gap-sm mx-xs px-sm py-xs font-label-bold text-label-bold mb-base hover:bg-surface-variant transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span> Contact
+            </a>
+<div class="mt-lg px-margin-mobile">
+<button class="w-full bg-secondary text-on-secondary py-sm rounded-lg font-label-bold text-label-bold shadow-level-1 hover:bg-on-secondary-container transition-colors active:scale-95 duration-150">
+                    Apply Now
+                </button>
+</div>
+</nav>
+</div>
+<!-- Main Content Canvas -->
+<main class="w-full">
+<!-- Hero Section (Bento Grid Style) -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-md h-auto lg:h-[600px]">
+<!-- Main Hero Panel -->
+<div class="col-span-1 lg:col-span-8 bg-surface-container-lowest rounded-xl shadow-level-1 p-lg flex flex-col justify-center relative overflow-hidden group">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-[0.03] transition-opacity duration-700 group-hover:opacity-[0.08]" data-alt="A modern, high-end academic campus library space bathed in soft, natural morning light. The setting is clean, minimal, and professional, utilizing a light mode aesthetic with crisp whites, gentle grays, and subtle teal accents. The atmosphere conveys intellectual rigor and professional excellence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZNuo3Ilg5oyOIdZ5T3qOA6NJoQHGIhMNo68_i9gGp0dbji2TDRs9-cuXoKL8yxfTT-SkFDuaBGM2zkIYf2tIvaMZ09mp2s2VwPMQBwippokwk7ZoRNYjCVYJRgZbH9vX6wYPhmCdgqILYhoVKtc2E05UpixDiwdeniXDUZWxCIgOSrR-p0rW8UqFz3qrf6er6W4WwFL9We23tZLjwBIKLjR2GQqpgxOmy9celiBBdwleQyuhjyVW7SQ')"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed-variant px-sm py-base rounded-full font-label-bold text-caption mb-md">Professional Excellence</span>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-md">Master Your Career with Structured Brilliance.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-xl">Elevate your professional trajectory with our rigorous, industry-aligned training programs designed for career-switchers and lifelong learners.</p>
+<div class="flex flex-col sm:flex-row gap-sm">
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-bold text-label-bold shadow-level-1 hover:bg-primary-container transition-colors flex items-center justify-center gap-xs">
+                                Discover our courses
+                                <span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-transparent border-2 border-primary text-primary px-lg py-sm rounded-lg font-label-bold text-label-bold hover:bg-surface-container transition-colors flex items-center justify-center">
+                                View Curriculum
+                            </button>
+</div>
+</div>
+</div>
+<!-- Stats Side Panels (Vertical Stack on Desktop) -->
+<div class="col-span-1 lg:col-span-4 flex flex-col gap-gutter lg:gap-md">
+<!-- Stat Card 1 -->
+<div class="flex-1 bg-surface-container-lowest rounded-xl shadow-level-1 p-md flex flex-col justify-center border-l-4 border-secondary">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined fill" data-icon="groups">groups</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface-variant">Alumni Network</span>
+</div>
+<div class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">15,000+</div>
+<div class="font-body-sm text-body-sm text-outline mt-base">Professionals trained globally.</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="flex-1 bg-primary rounded-xl shadow-level-2 p-md flex flex-col justify-center text-on-primary">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-on-primary/10 text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined fill" data-icon="trending_up">trending_up</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-primary/80">Success Rate</span>
+</div>
+<div class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary">94%</div>
+<div class="font-body-sm text-body-sm text-on-primary/70 mt-base">Employment within 6 months.</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Courses Section (Horizontal Scroll on Mobile, Grid on Desktop) -->
+<section class="bg-surface-container-low py-xl">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Featured Programs</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-base">Accelerate your learning with our top-rated courses.</p>
+</div>
+<button class="hidden sm:flex text-secondary font-label-bold text-label-bold items-center gap-xs hover:text-on-secondary-container transition-colors">
+                        View all <span class="material-symbols-outlined text-[20px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<!-- Course Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Course Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-level-1 overflow-hidden flex flex-col group hover:shadow-level-2 transition-shadow">
+<div class="h-48 w-full relative overflow-hidden">
+<div class="bg-cover bg-center w-full h-full transform transition-transform duration-500 group-hover:scale-105" data-alt="A clean, minimalist desktop setup featuring a sleek monitor displaying lines of code. The environment is bright and professional, utilizing light gray and teal tones to convey a modern, corporate aesthetic focused on technology and development." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDz4qlPr8-nNH-t5dIQ7uVkg3gT9aqZFBhQmElHLjZ8P2x7I7RH71cpntXk80rZi6mnvq0l7RwHpZMgbUb1LJnb1yFVL27zPNV3otnCeJcRPIlzkcCC2H0C3bAbTqqTvFgEWHCbahP87DBpvcoFJoAH4Fx-zSgiOb0SjK-CHmz20cf2PeWttOKyW7s8XtY0Di_4qYPx49uXr3KseCBwL-ZEXdJbIg38mBKvJi4BkpPsczBm4NZK1CTh9Q')"></div>
+<div class="absolute top-sm left-sm bg-surface-container-lowest/90 backdrop-blur-sm px-sm py-xs rounded text-caption font-label-bold text-primary">Data Science</div>
+</div>
+<div class="p-md flex flex-col flex-1">
+<h3 class="font-headline-md text-[20px] leading-[28px] font-semibold text-primary mb-xs">Advanced Data Analytics</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-1">Master Python, SQL, and Machine Learning algorithms in this comprehensive 12-week immersive program.</p>
+<div class="flex items-center justify-between border-t border-surface-variant pt-sm mt-auto">
+<div class="flex items-center gap-xs text-outline font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span> 12 Weeks
+                                </div>
+<button class="text-secondary font-label-bold text-label-bold hover:text-on-secondary-container transition-colors">Details</button>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-level-1 overflow-hidden flex flex-col group hover:shadow-level-2 transition-shadow">
+<div class="h-48 w-full relative overflow-hidden">
+<div class="bg-cover bg-center w-full h-full transform transition-transform duration-500 group-hover:scale-105" data-alt="A professional business meeting setting in a modern, light-filled conference room. Whiteboards with strategic diagrams are slightly out of focus in the background. The visual style is crisp, corporate, and minimalist, using a cool color palette with teal accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQSsU8DGnWnYbYaKCOZYQketwVtLlGaHzd-o1vfQVp6kdoOOP-t_Rly4mh_WLZ6UHtNbix0jQBEFmlIOh1Wg7Knhl7TdRfzFgGV43Nra8lCLAUJI05cGrdOjSOpM61SQmR3Xza8oBEmzuQhRUK4Fn_Chm5t95Cfi4iXSm02EHcb90HQ7CDgBDRFlr1F1N3SQCjpjv6Y_N1MgpedI_dRzzgjoXzrSviT226Kad78gHhcUkasQR7Sf8tFg')"></div>
+<div class="absolute top-sm left-sm bg-surface-container-lowest/90 backdrop-blur-sm px-sm py-xs rounded text-caption font-label-bold text-primary">Management</div>
+</div>
+<div class="p-md flex flex-col flex-1">
+<h3 class="font-headline-md text-[20px] leading-[28px] font-semibold text-primary mb-xs">Agile Project Management</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-1">Gain mastery in Scrum, Kanban, and modern leadership frameworks to drive team success and deliver results.</p>
+<div class="flex items-center justify-between border-t border-surface-variant pt-sm mt-auto">
+<div class="flex items-center gap-xs text-outline font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span> 8 Weeks
+                                </div>
+<button class="text-secondary font-label-bold text-label-bold hover:text-on-secondary-container transition-colors">Details</button>
+</div>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-level-1 overflow-hidden flex flex-col group hover:shadow-level-2 transition-shadow hidden lg:flex">
+<div class="h-48 w-full relative overflow-hidden">
+<div class="bg-cover bg-center w-full h-full transform transition-transform duration-500 group-hover:scale-105" data-alt="A creative workspace showing digital design tools on a high-end tablet. The scene is immaculate, employing ample whitespace, subtle ambient lighting, and a refined corporate modern aesthetic in light mode." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCp49G73jl0ZiztMMRaZ-gp9td663-VD5V1uU2Wb07qsUj1Blvyk5WypxaKw2DRhq2M3hXgy0w48m2Rqjiq58If8_LzjE3OL_H2oUjnzpYAOeD6mmfLaSbbYbpnFgijW65Akazdl0hOyMrh6FIaWgilNaUMByUWSOXZaHPuVW3fJcYjiKFZk4EekcBtCXdZlQ5pXT1vv6f5Na8b2qXFEgXJvXFs6w1qIe8hzUTWko2ZtRVlT1EWhjTlgA')"></div>
+<div class="absolute top-sm left-sm bg-surface-container-lowest/90 backdrop-blur-sm px-sm py-xs rounded text-caption font-label-bold text-primary">Design</div>
+</div>
+<div class="p-md flex flex-col flex-1">
+<h3 class="font-headline-md text-[20px] leading-[28px] font-semibold text-primary mb-xs">UX/UI Design Architecture</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-1">Learn to build user-centric interfaces through rigorous research, wireframing, and interactive prototyping.</p>
+<div class="flex items-center justify-between border-t border-surface-variant pt-sm mt-auto">
+<div class="flex items-center gap-xs text-outline font-caption text-caption">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span> 10 Weeks
+                                </div>
+<button class="text-secondary font-label-bold text-label-bold hover:text-on-secondary-container transition-colors">Details</button>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full sm:hidden mt-md bg-transparent border border-outline text-primary py-sm rounded-lg font-label-bold text-label-bold">
+                    View all programs
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-primary dark:bg-surface-container-lowest w-full bg-primary dark:bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-margin-mobile md:px-margin-desktop py-xl max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-headline-md text-headline-md text-on-primary mb-sm">Academia Pro</div>
+<p class="font-body-sm text-body-sm text-on-primary/80 dark:text-on-surface/80 max-w-sm mb-lg">Empowering the next generation of professionals through rigorous, industry-aligned education.</p>
+<div class="font-caption text-caption text-on-primary/60">
+                    © 2024 Academia Pro. Professional Excellence.
+                </div>
+</div>
+<div class="col-span-1 flex flex-col gap-sm">
+<a class="font-body-sm text-body-sm text-on-primary/80 dark:text-on-surface/80 hover:text-secondary-fixed transition-colors cursor-pointer" href="#">Curriculum</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 dark:text-on-surface/80 hover:text-secondary-fixed transition-colors cursor-pointer" href="#">Support</a>
+</div>
+<div class="col-span-1 flex flex-col gap-sm">
+<a class="font-body-sm text-body-sm text-on-primary/80 dark:text-on-surface/80 hover:text-secondary-fixed transition-colors cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-primary/80 dark:text-on-surface/80 hover:text-secondary-fixed transition-colors cursor-pointer" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
